@@ -1,5 +1,13 @@
 ﻿# chat-node
 
+## Vista previa
+
+Chat en tiempo real con varios clientes conectados al mismo tiempo.
+
+![Conversación entre clientes](assets/conversacion.png)
+
+![Conversación en tiempo real](assets/conversacion-2.png)
+
 Chat en tiempo real construido con **Node.js**, **Express** y **Socket.IO**. El servidor atiende el cliente web (carpeta `public/`) y comunica a los usuarios mediante WebSockets.
 
 ## Requisitos
