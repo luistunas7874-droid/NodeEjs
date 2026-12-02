@@ -10,8 +10,6 @@ Chat en tiempo real construido con **Node.js**, **Express** y **Socket.IO**. El 
 
 ![Chat en línea en Render](assets/render-en-linea.png)
 
-![Chat en línea en celular](assets/render-movil.png)
-
 ## Vista previa
 
 ### Versión final
@@ -74,3 +72,4 @@ La aplicación está desplegada como **Web Service** de Node.js en [Render](http
 | Instance Type | Free |
 
 El servidor toma el puerto de la variable de entorno `PORT` que Render asigna, y el `package.json` fija la versión de Node en `engines`.
+
